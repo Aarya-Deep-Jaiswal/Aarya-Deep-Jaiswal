@@ -1,269 +1,228 @@
 
+<!--
+  AARYA DEEP JAISWAL — GITHUB PROFILE README
+  Design: Minimal / Dark / Violet
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=220&section=header&text=Aarya%20Deep%20Jaiswal&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Aarya Deep Jaiswal Header" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d12&height=8" width="100%" />
 
 <br/>
 
-<a href="https://github.com/Aarya-Deep-Jaiswal">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+Full-Stack+Applications+%F0%9F%9A%80;Engineering+Scalable+Backend+Systems+%E2%9A%A1;Exploring+AI-Powered+Products+%F0%9F%A4%96;Turning+Ideas+Into+Working+Software+%E2%9C%A8" alt="Typing SVG" />
-</a>
+# AARYA DEEP JAISWAL
+
+### SOFTWARE ENGINEER · FULL-STACK DEVELOPER
+
+Building products, engineering systems, and turning ideas into software.
+
+<br/>
+
+<a href="https://codewithaaryadev.vercel.app/">PORTFOLIO</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/aarya-deep-jaiswal/">LINKEDIN</a>
+&nbsp; · &nbsp;
+<a href="mailto:aaryadeep.official@gmail.com">EMAIL</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/Aarya-Deep-Jaiswal">GITHUB</a>
 
 <br/><br/>
 
-<a href="https://codewithaaryadev.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://www.linkedin.com/in/aarya-deep-jaiswal/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/Aarya-Deep-Jaiswal">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:aaryadeep.official@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full-Stack+Engineering;Frontend+%2B+Backend+Development;AI-Powered+Applications;Building+Things+That+Actually+Work." alt="Developer focus" />
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Aarya-Deep-Jaiswal&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/Aarya-Deep-Jaiswal?style=flat-square&color=6366F1&label=FOLLOWERS)
+<img src="https://komarev.com/ghpvc/?username=Aarya-Deep-Jaiswal&style=flat-square&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## `$ whoami`
+## 01 / INTRODUCTION
 
-Software Engineer focused on building scalable, reliable, and user-centric applications.
-
-I enjoy working across the entire development lifecycle — designing frontend experiences, engineering backend services, integrating APIs, optimizing databases, and turning product ideas into working software.
-
-Previously worked at **LTM (formerly LTIMindtree)** on enterprise engineering initiatives for **Adani Airport Holdings Limited**, contributing to the Aviio airport operations platform.
-
-Outside enterprise engineering, I build independent products spanning AI-powered SaaS applications, cloud-based developer tools, and real-time communication systems.
-
-```javascript
-const aarya = {
-    role: "Software Engineer",
-    location: "Bengaluru, India",
-
-    experience: {
-        enterprise: "LTM",
-        engineering: "Full-Stack Development"
-    },
-
-    interests: [
-        "Backend Engineering",
-        "Full-Stack Development",
-        "AI-Powered Products",
-        "Database Engineering",
-        "System Design"
-    ],
-
-    primaryStack: [
-        "TypeScript",
-        "React",
-        "Next.js",
-        "Node.js",
-        "PostgreSQL",
-        "MongoDB"
-    ],
-
-    problemSolving: "320+ DSA Problems",
-
-    philosophy: "Build things. Understand them. Make them better."
-};
+```text
+A software engineer who enjoys building beyond the interface.
 ```
 
----
+I'm a Computer Science graduate and Software Engineer focused on **full-stack development, backend engineering, and AI-powered applications**.
 
-## 💼 Engineering Experience
+I've worked on enterprise software at **LTM (formerly LTIMindtree)**, contributing to the Aviio platform for Adani Airport Holdings Limited.
 
-**Software Engineer — LTM (formerly LTIMindtree)**
+I enjoy taking ownership across the development lifecycle — from building responsive interfaces and designing APIs to working with databases, integrating services, and debugging application issues.
 
-*September 2025 – November 2026 | Bengaluru, India*
-
-**Client: Adani Airport Holdings Limited | Aviio Platform**
-
-Worked across frontend, backend and database engineering in an enterprise airport operations platform.
-
-- Developed and modified frontend components using React, Next.js and TypeScript.
-- Built and modified backend functionality and REST APIs using Node.js and TypeScript.
-- Worked with PostgreSQL, writing SQL queries involving joins, CTEs, subqueries and aggregations.
-- Performed database validation, API testing and troubleshooting using SQL and Postman.
-- Collaborated with developers on feature implementation, debugging, code reviews and Git workflows.
-- Contributed to application testing and production data validation.
+**Currently interested in:** Full-Stack Engineering · Backend Systems · AI Products · System Design
 
 ---
 
-## 🛠️ Technical Arsenal
+## 02 / TECHNICAL TOOLKIT
 
-<div align="center">
+**Frontend**
 
-### Languages
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,html,css" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=js,ts,cpp,python" alt="JavaScript, TypeScript, C++, Python" />
+**Backend & Languages**
 
-### Frontend Engineering
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,cpp,python" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css" alt="React, Next.js, Redux, Tailwind, HTML, CSS" />
+**Databases & Data Layer**
 
-### Backend Engineering
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,socketio" alt="Node.js, Express, Socket.IO" />
+**Cloud, DevOps & Developer Tools**
 
-### Databases & ORM
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vercel,vscode" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" alt="PostgreSQL, MongoDB, Redis, Prisma" />
+**AI & Productivity**
 
-### Cloud, DevOps & Tools
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vercel,vscode" alt="AWS, Docker, Git, GitHub, Postman, Vercel, VS Code" />
-
-### AI & Development Tools
-
-<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-<img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
-
-</div>
+`Google Gemini` · `OpenAI APIs` · `Claude` · `Cursor` · `Antigravity` · `LangChain / RAG (Fundamentals)`
 
 ---
 
-## 🚀 Featured Projects
+## 03 / SELECTED WORK
 
-<div align="center">
+Three products. Three different engineering challenges.
 
-### 📚 InkForge AI
+### 01 — INKFORGE AI
 
-**AI-Powered SaaS eBook Creator**
+**AI-powered eBook creation platform**
 
 <a href="https://inkforge-ai-eight.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Application-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Application" />
+<img src="https://img.shields.io/badge/VIEW_LIVE_APPLICATION-8B5CF6?style=flat-square&logo=vercel&logoColor=white" />
 </a>
 <a href="https://github.com/Aarya-Deep-Jaiswal/AI-Powered-eBook-Creator">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+<img src="https://img.shields.io/badge/VIEW_SOURCE-222222?style=flat-square&logo=github&logoColor=white" />
 </a>
 
-</div>
+An AI-powered SaaS application that transforms ideas into structured eBooks.
 
-An AI-powered content creation platform that transforms ideas into structured eBooks using Google Gemini.
+- Integrated Google Gemini for book outlines and chapter generation.
+- Built chapter creation, editing, management and reordering workflows.
+- Implemented PDF and DOCX export functionality.
+- Developed backend APIs, authentication and database integration.
 
-- Integrated Google Gemini APIs for automated book outlines and chapter generation.
-- Built chapter management, content editing and drag-and-drop reordering.
-- Implemented PDF and DOCX document export functionality.
-- Developed backend APIs, authentication and MongoDB-based data management.
-- Integrated frontend and backend workflows for a complete content creation experience.
-
-`React` `Node.js` `Express.js` `MongoDB` `Google Gemini` `JWT`
+`React` `Node.js` `Express` `MongoDB` `Google Gemini`
 
 ---
 
-<div align="center">
+### 02 — CODE-CRAFT
 
-### 💻 Code-Craft
-
-**Cloud-Based SaaS Online IDE**
+**Cloud-based online development environment**
 
 <a href="https://code-craft-alpha-gold.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Application-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Application" />
+<img src="https://img.shields.io/badge/VIEW_LIVE_APPLICATION-8B5CF6?style=flat-square&logo=vercel&logoColor=white" />
 </a>
 <a href="https://github.com/Aarya-Deep-Jaiswal/Code-Craft">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+<img src="https://img.shields.io/badge/VIEW_SOURCE-222222?style=flat-square&logo=github&logoColor=white" />
 </a>
 
-</div>
+A browser-based coding environment designed to make writing and executing code accessible from anywhere.
 
-A browser-based coding environment designed to help developers write, execute and share code across multiple programming languages.
-
-- Developed the application using Next.js 15 and TypeScript.
-- Integrated external code execution APIs for multi-language execution.
-- Implemented authentication and user session management using Clerk.
+- Built using Next.js 15 and TypeScript.
+- Integrated external code execution APIs for multiple programming languages.
+- Implemented authentication and session management using Clerk.
 - Used Convex for reactive backend data management.
-- Built a VS Code-inspired interface with themes, execution history and code-sharing functionality.
+- Created a VS Code-inspired developer interface.
 
 `Next.js 15` `TypeScript` `Convex` `Clerk` `Tailwind CSS`
 
 ---
 
-<div align="center">
+### 03 — REAL-TIME CHAT
 
-### 💬 Real-Time Chat Application
-
-**Full-Stack Messaging Platform**
+**Full-stack messaging application**
 
 <a href="https://chat-app-lkot.onrender.com/">
-<img src="https://img.shields.io/badge/Live%20Application-8B5CF6?style=for-the-badge&logo=render&logoColor=white" alt="Live Application" />
+<img src="https://img.shields.io/badge/VIEW_LIVE_APPLICATION-8B5CF6?style=flat-square&logo=render&logoColor=white" />
 </a>
 <a href="https://github.com/Aarya-Deep-Jaiswal/Chat-App">
-<img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+<img src="https://img.shields.io/badge/VIEW_SOURCE-222222?style=flat-square&logo=github&logoColor=white" />
 </a>
 
-</div>
+A real-time communication platform with instant messaging and user authentication.
 
-A real-time messaging application featuring instant communication, authentication and online presence.
-
-- Implemented bidirectional messaging using Socket.IO and WebSockets.
+- Implemented real-time communication using Socket.IO and WebSockets.
 - Developed REST APIs using Node.js and Express.
-- Integrated JWT authentication and bcrypt password hashing.
-- Implemented real-time message updates and online status tracking.
-- Built a responsive React interface with integrated backend communication.
+- Integrated JWT authentication and password hashing.
+- Implemented online presence and real-time message updates.
+- Built a responsive React frontend.
 
-`React` `Node.js` `Express.js` `MongoDB` `Socket.IO` `JWT`
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aarya-Deep-Jaiswal&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarya-Deep-Jaiswal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Aarya-Deep-Jaiswal&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aarya-Deep-Jaiswal&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" />
-
-</div>
+`React` `Node.js` `Express` `MongoDB` `Socket.IO` `JWT`
 
 ---
 
-## 🧠 Problem Solving
+## 04 / PROFESSIONAL EXPERIENCE
+
+**LTM — Software Engineering**
+
+`September 2025 – November 2026` · Bengaluru, India
+
+**Client:** Adani Airport Holdings Limited  
+**Platform:** Aviio
+
+Worked across frontend, backend and database engineering in an enterprise application environment.
+
+- Developed and modified frontend components using React, Next.js and TypeScript.
+- Built and modified backend functionality and REST APIs using Node.js and TypeScript.
+- Wrote PostgreSQL queries involving joins, CTEs, subqueries and aggregations.
+- Performed API testing, database validation and troubleshooting using Postman and SQL.
+- Collaborated on debugging, feature implementation, code reviews and Git workflows.
+- Contributed to production data validation and application issue resolution.
+
+---
+
+## 05 / ENGINEERING & PROBLEM SOLVING
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/320%2B-DSA%20Problems-8B5CF6?style=for-the-badge" alt="320+ DSA Problems" />
-<img src="https://img.shields.io/badge/Level%206-Coder-6366F1?style=for-the-badge" alt="Level 6 Coder" />
+<img src="https://img.shields.io/badge/320%2B-DSA_PROBLEMS-8B5CF6?style=for-the-badge&labelColor=111111" />
+&nbsp;
+<img src="https://img.shields.io/badge/C%2B%2B-PROBLEM_SOLVING-6366F1?style=for-the-badge&labelColor=111111" />
 
 </div>
 
-I enjoy solving algorithmic problems and strengthening my understanding of computer science fundamentals.
+I enjoy strengthening my computer science fundamentals through algorithmic problem solving.
 
-- Data Structures and Algorithms
-- Problem Solving using C++
-- Algorithm Optimization
+- Data Structures & Algorithms
 - Object-Oriented Programming
-- SQL and Database Fundamentals
+- SQL & Database Fundamentals
+- Algorithmic Thinking
+- Problem Solving with C++
 
 ---
 
-## 🎓 Education & Certifications
+## 06 / GITHUB ACTIVITY
 
-**Bachelor of Technology — Computer Science & Engineering**
+<div align="center">
 
-Siliguri Institute of Technology | 2021 – 2025
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aarya-Deep-Jaiswal&show_icons=true&hide_border=true&bg_color=0d0d12&title_color=A78BFA&icon_color=A78BFA&text_color=E4E4E7&rank_icon=github" alt="GitHub stats" />
 
-CGPA: **8.53 / 10**
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarya-Deep-Jaiswal&layout=compact&hide_border=true&bg_color=0d0d12&title_color=A78BFA&text_color=E4E4E7&langs_count=6" alt="Top languages" />
 
-**Certifications**
+<br/><br/>
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aarya-Deep-Jaiswal&bg_color=0d0d12&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity" />
+
+</div>
+
+---
+
+## 07 / EDUCATION
+
+**B.Tech — Computer Science & Engineering**
+
+Siliguri Institute of Technology · 2021–2025
+
+**CGPA: 8.53 / 10**
+
+Certifications:
 
 - AWS Cloud Technical Essentials — Amazon Web Services
 - Docker for Beginners — KodeKloud
@@ -271,28 +230,28 @@ CGPA: **8.53 / 10**
 
 ---
 
-## 🤝 Let's Build Something Together
+## 08 / LET'S CONNECT
 
-I'm interested in software engineering opportunities, challenging engineering problems, meaningful collaborations and building products that make a difference.
-
-If you're working on something interesting, let's connect!
+I'm always interested in interesting engineering challenges, building useful products, and collaborating with people who enjoy creating things.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/aarya-deep-jaiswal/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-8B5CF6?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://codewithaaryadev.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-8B5CF6?style=flat-square&logo=vercel&logoColor=white" />
 </a>
 <a href="mailto:aaryadeep.official@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<img src="https://img.shields.io/badge/EMAIL-Say_Hello-8B5CF6?style=flat-square&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**"Great software isn't just written. It's engineered."** ⚡
+**BUILD WITH PURPOSE. ENGINEER WITH PRECISION.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:09090B&height=120&section=footer" width="100%" alt="Footer" />
+<br/>
+
+<sub>© Aarya Deep Jaiswal · Software Engineer</sub>
 
 </div>
