@@ -6,17 +6,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d12&height=8" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=230&section=header&text=Aarya%20Deep%20Jaiswal&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=16&descAlignY=58" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:4338CA,100:7C3AED&height=230&section=header&text=Aarya%20Deep%20Jaiswal&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=16&descAlignY=58" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=230&section=header&text=Aarya%20Deep%20Jaiswal&fontSize=48&fontColor=FFFFFF&fontAlignY=38" width="100%" alt="Aarya Deep Jaiswal" />
+</picture>
 
 <br/>
 
-# AARYA DEEP JAISWAL
-
-### SOFTWARE ENGINEER · FULL-STACK DEVELOPER
-
-Building products, engineering systems, and turning ideas into software.
-
-<br/>
+### Building products, engineering systems, and turning ideas into software.
 
 <a href="https://codewithaaryadev.vercel.app/">PORTFOLIO</a>
 &nbsp; · &nbsp;
@@ -202,17 +202,13 @@ I enjoy strengthening my computer science fundamentals through algorithmic probl
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aarya-Deep-Jaiswal&show_icons=true&hide_border=true&bg_color=0d0d12&title_color=A78BFA&icon_color=A78BFA&text_color=E4E4E7&rank_icon=github" alt="GitHub stats" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarya-Deep-Jaiswal&layout=compact&hide_border=true&bg_color=0d0d12&title_color=A78BFA&text_color=E4E4E7&langs_count=6" alt="Top languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Aarya-Deep-Jaiswal&theme=transparent&hide_border=true&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" width="80%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aarya-Deep-Jaiswal&bg_color=0d0d12&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity" />
+<img src="https://raw.githubusercontent.com/Aarya-Deep-Jaiswal/Aarya-Deep-Jaiswal/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
 
 </div>
-
----
 
 ## 07 / EDUCATION
 
